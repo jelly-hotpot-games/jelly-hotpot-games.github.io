@@ -74,6 +74,8 @@ a.game-card:hover { transform: translateY(-4px); box-shadow: 0 24px 44px -18px r
 .game-card .num { font-family: Fredoka, sans-serif; font-weight: 700; font-size: 13px; letter-spacing: .08em; text-transform: uppercase;
   color: #fff; background: var(--hot); border-radius: 999px; padding: 3px 12px; }
 .game-card.pool .num { background: #2fae5a; }
+.app-icon { width: 112px; height: 112px; border-radius: 26px; box-shadow: 0 12px 20px -10px rgba(110, 30, 70, .5), 0 0 0 4px #fff; margin-top: 4px; transition: transform .3s cubic-bezier(.3, 1.4, .5, 1); }
+.game-card:hover .app-icon, .game-card:focus-visible .app-icon { transform: translateY(-4px) rotate(-3deg); }
 .card-art { display: flex; justify-content: center; align-items: flex-end; height: 92px; }
 .card-art img { width: 84px; height: 84px; object-fit: contain; filter: drop-shadow(0 8px 10px rgba(110, 30, 70, .25)); animation: bob 4s ease-in-out infinite; }
 .card-art img + img { width: 72px; height: 72px; margin-left: -14px; animation-delay: -2s; }
@@ -182,6 +184,7 @@ footer .links { margin-top: 6px; display: flex; justify-content: center; flex-wr
 @media (max-width: 480px) {
   .bundle { gap: 12px; }
   .game-card { padding: 16px 12px 18px; gap: 8px; }
+  .app-icon { width: 84px; height: 84px; border-radius: 20px; }
   .card-art { height: 70px; } .card-art img { width: 64px; height: 64px; } .card-art img + img { width: 54px; height: 54px; }
   .card-line { font-size: 13.5px; } .status { font-size: 12.5px; padding: 4px 10px; } .card-name { font-size: 20px; }
   nav a { padding: 8px 10px; }
@@ -203,7 +206,7 @@ footer .links { margin-top: 6px; display: flex; justify-content: center; flex-wr
 .ripple-hero .tag { color: #4f5ee8; }
 
 /* the fanned phones at the top: one per game, spread like a hand of cards */
-.fan { position: relative; height: clamp(215px, 37vw, 420px); max-width: 980px; margin: clamp(10px, 2vw, 24px) auto 0; }
+.fan { position: relative; height: clamp(215px, 37vw, 420px); max-width: 980px; margin: clamp(10px, 2vw, 24px) auto clamp(40px, 7vw, 84px); }
 .fan-phone { position: absolute; left: 50%; bottom: 0; width: clamp(118px, 21vw, 230px); transform-origin: 50% 150%;
   transform: translateX(-50%) rotate(var(--r)); transition: transform .35s cubic-bezier(.3, 1.4, .5, 1); }
 .fan-phone .phone { padding: clamp(5px, .8vw, 9px); border-radius: clamp(20px, 3vw, 38px); }
