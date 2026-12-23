@@ -208,7 +208,7 @@ footer .links { margin-top: 6px; display: flex; justify-content: center; flex-wr
   transform: translateX(-50%) rotate(var(--r)); transition: transform .35s cubic-bezier(.3, 1.4, .5, 1); }
 .fan-phone .phone { padding: clamp(5px, .8vw, 9px); border-radius: clamp(20px, 3vw, 38px); }
 .fan-phone .phone img { border-radius: clamp(15px, 2.3vw, 30px); }
-.fan-phone.p1 { --r: -24deg; z-index: 1; } .fan-phone.p2 { --r: -8deg; z-index: 2; } .fan-phone.p3 { --r: 8deg; z-index: 3; } .fan-phone.p4 { --r: 24deg; z-index: 4; }
+.fan-phone.p1 { --r: 24deg; z-index: 4; } .fan-phone.p2 { --r: 8deg; z-index: 3; } .fan-phone.p3 { --r: -8deg; z-index: 2; } .fan-phone.p4 { --r: -24deg; z-index: 1; }
 .fan-phone:hover, .fan-phone:focus-visible { transform: translateX(-50%) rotate(var(--r)) translateY(-18px); z-index: 5; }
 .fan::before { content: ""; position: absolute; left: 10%; right: 10%; bottom: -4%; height: 70%; border-radius: 50%;
   background: radial-gradient(closest-side, rgba(255, 170, 205, .55), rgba(190, 170, 255, .25) 60%, transparent); }
