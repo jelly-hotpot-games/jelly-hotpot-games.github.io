@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Jelly Hotpot · Wobble Jar and Wobble Pool</title>
-<meta name="description" content="Jelly Hotpot is a tiny indie studio making a bundle of four cosy, squishy games. Wobble Jar, a drop-and-merge jelly puzzle, and Wobble Pool, a squishy jelly pool game, are coming soon.">
-<meta property="og:title" content="Jelly Hotpot: Wobble Jar and Wobble Pool">
-<meta property="og:description" content="Four cosy, squishy games from one little studio. Wobble Jar and Wobble Pool are coming soon.">
+<title>Jelly Hotpot · Wobble Jar, Pool, Squeeze and Ripple</title>
+<meta name="description" content="Jelly Hotpot is a tiny indie studio making four cosy, squishy games: Wobble Jar (drop and merge), Wobble Pool (jelly pool), Wobble Squeeze (a jelly sliding puzzle) and Wobble Ripple (find hidden treasure by the sound of ripples). Coming soon to Google Play.">
+<meta property="og:title" content="Jelly Hotpot: four cosy jelly games">
+<meta property="og:description" content="Wobble Jar, Wobble Pool, Wobble Squeeze and Wobble Ripple: four cosy, squishy games from one little studio, coming soon.">
 <meta property="og:image" content="https://rassiedry-eng.github.io/img/wobble-jar-banner.jpg">
 <meta property="og:type" content="website">
 <meta name="theme-color" content="#ffd6e4">
@@ -24,12 +24,18 @@
 </header>
 
 <main>
-  <!-- the bundle: four games, two on the way -->
+  <!-- the bundle: four games, fanned out like a hand of cards -->
   <section class="bundle-band" id="games">
     <div class="wrap">
       <p class="eyebrow center">The Jelly Hotpot bundle</p>
       <h1 class="center bundle-title">Four cosy games, one jelly family</h1>
-      <p class="center sub">Two games are almost out of the pot. Two more are still simmering.</p>
+      <p class="center sub">Drop, pot, squeeze and splash. All four are nearly out of the pot.</p>
+      <div class="fan" aria-label="The four games">
+        <a class="fan-phone p1" href="#wobble-jar" aria-label="Wobble Jar"><div class="phone"><img src="/img/shot-1-start@720.webp" alt="Wobble Jar start screen" width="720" height="1280" fetchpriority="high"></div></a>
+        <a class="fan-phone p2" href="#wobble-pool" aria-label="Wobble Pool"><div class="phone"><img src="/img/pool/shot-1-title@720.webp" alt="Wobble Pool start screen" width="720" height="1280"></div></a>
+        <a class="fan-phone p3" href="#wobble-squeeze" aria-label="Wobble Squeeze"><div class="phone"><img src="/img/squeeze/shot-1-title@720.webp" alt="Wobble Squeeze start screen" width="720" height="1280"></div></a>
+        <a class="fan-phone p4" href="#wobble-ripple" aria-label="Wobble Ripple"><div class="phone"><img src="/img/ripple/shot-1-title@720.webp" alt="Wobble Ripple start screen" width="720" height="1280"></div></a>
+      </div>
       <div class="bundle">
         <a class="game-card jar" href="#wobble-jar">
           <span class="num">Game 1</span>
@@ -45,18 +51,20 @@
           <span class="card-line">Pull, aim and pot squishy jellies.</span>
           <span class="status">Coming soon</span>
         </a>
-        <div class="game-card simmering">
+        <a class="game-card squeeze" href="#wobble-squeeze">
           <span class="num">Game 3</span>
-          <span class="card-art" aria-hidden="true"><img src="/img/jelly-hotpot.png" alt="" width="320" height="320"></span>
-          <span class="card-name">Simmering</span>
-          <span class="card-line">Something squishy is cooking.</span>
-        </div>
-        <div class="game-card simmering">
+          <span class="card-art" aria-hidden="true"><img src="/img/squeeze/pink.webp" alt="" width="200" height="200"><img src="/img/squeeze/blue.webp" alt="" width="200" height="200"></span>
+          <img class="card-logo" src="/img/ui/wobble-squeeze-logo.webp" alt="Wobble Squeeze" width="943" height="141">
+          <span class="card-line">Slide, squeeze and mix jellies into moulds.</span>
+          <span class="status">Coming soon</span>
+        </a>
+        <a class="game-card ripple" href="#wobble-ripple">
           <span class="num">Game 4</span>
-          <span class="card-art" aria-hidden="true"><img src="/img/jelly-hotpot.png" alt="" width="320" height="320"></span>
-          <span class="card-name">Simmering</span>
-          <span class="card-line">Still a secret recipe.</span>
-        </div>
+          <span class="card-art" aria-hidden="true"><img src="/img/ripple/bear.webp" alt="" width="200" height="200"><img src="/img/ripple/coin.webp" alt="" width="200" height="200"></span>
+          <img class="card-logo" src="/img/ui/wobble-ripple-logo.webp" alt="Wobble Ripple" width="943" height="158">
+          <span class="card-line">Drop, listen and scoop hidden treasure.</span>
+          <span class="status">Coming soon</span>
+        </a>
       </div>
     </div>
   </section>
@@ -197,6 +205,140 @@
     </div>
   </section>
 
+  <!-- game 3: Wobble Squeeze -->
+  <section class="hero squeeze-hero" id="wobble-squeeze">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <p class="eyebrow">Game 3 · A Jelly Hotpot game</p>
+        <h2><img class="logo" src="/img/ui/wobble-squeeze-logo.webp" alt="Wobble Squeeze" width="943" height="141"></h2>
+        <p class="tag">Slide · squeeze · mix</p>
+        <p class="lede">A squishy sliding puzzle. Every jelly keeps its size but not its shape: push it through a narrow gap and it stretches thin, then springs back. Join jellies to mix their colours, chop them in two, and fill every mould exactly.</p>
+        <div class="cta">
+          <span class="store soon" aria-label="Coming soon">
+            <svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path d="M6 3.5v17a1 1 0 0 0 1.5.86l14-8.5a1 1 0 0 0 0-1.72l-14-8.5A1 1 0 0 0 6 3.5z" fill="currentColor"/></svg>
+            <span><small>Coming</small>soon</span>
+          </span>
+          <span class="note">4 worlds · 48 levels</span>
+        </div>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="glow"></div>
+        <div class="phone"><img src="/img/squeeze/shot-2-dawn@720.webp" alt="" width="720" height="1280" loading="lazy"></div>
+        <img class="float f1" src="/img/squeeze/pink.webp" alt="" width="200" height="200">
+        <img class="float f2" src="/img/squeeze/blue.webp" alt="" width="200" height="200">
+        <img class="float f3" src="/img/squeeze/green.webp" alt="" width="200" height="200">
+        <img class="float f4" src="/img/squeeze/yellow.webp" alt="" width="200" height="200">
+        <img class="float f5" src="/img/squeeze/purple.webp" alt="" width="200" height="200">
+      </div>
+    </div>
+  </section>
+
+  <section class="band">
+    <div class="wrap">
+      <h2 class="center">A puzzle you can squish</h2>
+      <div class="features">
+        <article class="feature">
+          <img src="/img/squeeze/pink.webp" alt="" width="200" height="200" loading="lazy">
+          <div><h3>Four worlds</h3><p>Sugar Dawn, Jelly Lagoon, Starlit Wobble and the Candy Factory: 48 levels, with Sugar Volcano on the way.</p></div>
+        </article>
+        <article class="feature">
+          <img src="/img/squeeze/purple.webp" alt="" width="200" height="200" loading="lazy">
+          <div><h3>Mix and split</h3><p>Berry and Blue make Purple. Push jellies together to mix them, or split them back apart.</p></div>
+        </article>
+        <article class="feature">
+          <img src="/img/squeeze/blue.webp" alt="" width="200" height="200" loading="lazy">
+          <div><h3>Powers</h3><p>The Candy Cleaver, the Ice Pop and the Whisk, plus the Gummy Guide when you're stuck.</p></div>
+        </article>
+        <article class="feature">
+          <img src="/img/squeeze/yellow.webp" alt="" width="200" height="200" loading="lazy">
+          <div><h3>Stickers</h3><p>A sticker book for every world, shiny and holo stickers, and stars to win on every level.</p></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="band shots-band">
+    <div class="wrap">
+      <h2 class="center">Take a peek</h2>
+      <p class="center sub swipe">Swipe to see every world.</p>
+    </div>
+    <div class="shots" tabindex="0" aria-label="Wobble Squeeze screenshots">
+      <figure><div class="phone sm"><img src="/img/squeeze/shot-1-title.webp" alt="Wobble Squeeze start screen" width="540" height="960" loading="lazy"></div><figcaption>Start screen</figcaption></figure>
+      <figure><div class="phone sm"><img src="/img/squeeze/shot-2-dawn.webp" alt="A Sugar Dawn level" width="540" height="960" loading="lazy"></div><figcaption>Sugar Dawn</figcaption></figure>
+      <figure><div class="phone sm"><img src="/img/squeeze/shot-3-lagoon.webp" alt="A Jelly Lagoon level" width="540" height="960" loading="lazy"></div><figcaption>Jelly Lagoon</figcaption></figure>
+      <figure><div class="phone sm"><img src="/img/squeeze/shot-4-starlit.webp" alt="A Starlit Wobble level" width="540" height="960" loading="lazy"></div><figcaption>Starlit Wobble</figcaption></figure>
+      <figure><div class="phone sm"><img src="/img/squeeze/shot-5-factory.webp" alt="A Candy Factory level" width="540" height="960" loading="lazy"></div><figcaption>Candy Factory</figcaption></figure>
+      <figure><div class="phone sm"><img src="/img/squeeze/shot-6-stickers.webp" alt="The sticker book" width="540" height="960" loading="lazy"></div><figcaption>Sticker book</figcaption></figure>
+    </div>
+  </section>
+
+  <!-- game 4: Wobble Ripple -->
+  <section class="hero ripple-hero" id="wobble-ripple">
+    <div class="wrap hero-grid flip">
+      <div class="hero-copy">
+        <p class="eyebrow">Game 4 · A Jelly Hotpot game</p>
+        <h2><img class="logo" src="/img/ui/wobble-ripple-logo.webp" alt="Wobble Ripple" width="943" height="158"></h2>
+        <p class="tag">Drop · listen · scoop</p>
+        <p class="lede">Treasure is hiding under a wobbly jelly pond. Tap to drop a sugar drop and watch the ripples spread: everything they reach answers with its own sound and leaves a coloured ring. Find where the rings cross, then hold to scoop. Just don't scoop a sour bomb.</p>
+        <div class="cta">
+          <span class="store soon" aria-label="Coming soon">
+            <svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path d="M6 3.5v17a1 1 0 0 0 1.5.86l14-8.5a1 1 0 0 0 0-1.72l-14-8.5A1 1 0 0 0 6 3.5z" fill="currentColor"/></svg>
+            <span><small>Coming</small>soon</span>
+          </span>
+          <span class="note">5 ponds · 30 levels</span>
+        </div>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="glow"></div>
+        <div class="phone"><img src="/img/ripple/shot-3-lime@720.webp" alt="" width="720" height="1280" loading="lazy"></div>
+        <img class="float f1" src="/img/ripple/bear.webp" alt="" width="200" height="200">
+        <img class="float f2" src="/img/ripple/star.webp" alt="" width="200" height="200">
+        <img class="float f3" src="/img/ripple/coin.webp" alt="" width="200" height="200">
+        <img class="float f4" src="/img/ripple/sour.webp" alt="" width="200" height="200">
+        <img class="float f5" src="/img/ripple/coin.webp" alt="" width="200" height="200">
+      </div>
+    </div>
+  </section>
+
+  <section class="band">
+    <div class="wrap">
+      <h2 class="center">Treasure hunting by ear</h2>
+      <div class="features">
+        <article class="feature">
+          <img src="/img/ripple/bear.webp" alt="" width="200" height="200" loading="lazy">
+          <div><h3>Real ripples</h3><p>The pond is a real wave simulation: ripples spread, bounce off lily pads and leave shadows.</p></div>
+        </article>
+        <article class="feature">
+          <img src="/img/ripple/star.webp" alt="" width="200" height="200" loading="lazy">
+          <div><h3>Five ponds</h3><p>Strawberry, Lime Lagoon, Blueberry Midnight, Soda Springs and Lava Jam, each with a new twist.</p></div>
+        </article>
+        <article class="feature">
+          <img src="/img/ripple/coin.webp" alt="" width="200" height="200" loading="lazy">
+          <div><h3>Powers and echoes</h3><p>Big Splash, Glass Spoon and Hint. Every treasure you scoop ripples back and can ping the next.</p></div>
+        </article>
+        <article class="feature">
+          <img src="/img/ripple/sour.webp" alt="" width="200" height="200" loading="lazy">
+          <div><h3>30 stickers</h3><p>A sticker page for every pond, a song for every pond, and three stars to win on every level.</p></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="band shots-band">
+    <div class="wrap">
+      <h2 class="center">Take a peek</h2>
+      <p class="center sub swipe">Swipe to see every pond.</p>
+    </div>
+    <div class="shots" tabindex="0" aria-label="Wobble Ripple screenshots">
+      <figure><div class="phone sm"><img src="/img/ripple/shot-1-title.webp" alt="Wobble Ripple start screen" width="540" height="960" loading="lazy"></div><figcaption>Start screen</figcaption></figure>
+      <figure><div class="phone sm"><img src="/img/ripple/shot-2-strawberry.webp" alt="A Strawberry Pond level" width="540" height="960" loading="lazy"></div><figcaption>Strawberry Pond</figcaption></figure>
+      <figure><div class="phone sm"><img src="/img/ripple/shot-3-lime.webp" alt="A Lime Lagoon level with lily pads" width="540" height="960" loading="lazy"></div><figcaption>Lime Lagoon</figcaption></figure>
+      <figure><div class="phone sm"><img src="/img/ripple/shot-4-midnight.webp" alt="A Blueberry Midnight level" width="540" height="960" loading="lazy"></div><figcaption>Blueberry Midnight</figcaption></figure>
+      <figure><div class="phone sm"><img src="/img/ripple/shot-5-soda.webp" alt="A Soda Springs level" width="540" height="960" loading="lazy"></div><figcaption>Soda Springs</figcaption></figure>
+      <figure><div class="phone sm"><img src="/img/ripple/shot-6-lava.webp" alt="A Lava Jam level" width="540" height="960" loading="lazy"></div><figcaption>Lava Jam</figcaption></figure>
+    </div>
+  </section>
+
   <!-- the studio -->
   <section class="band">
     <div class="wrap">
@@ -205,9 +347,9 @@
         <div>
           <p class="eyebrow">The studio</p>
           <h2>Jelly Hotpot</h2>
-          <p>A tiny indie studio cooking up cosy, squishy little games: bright, cute and made to make you smile. Wobble Jar and Wobble Pool are the first two of four games on the stove, all in the same jelly family.</p>
-          <div class="simmer" aria-label="More games coming">
-            <span>Game 3 <small>simmering</small></span><span>Game 4 <small>simmering</small></span>
+          <p>A tiny indie studio cooking up cosy, squishy little games: bright, cute and made to make you smile. Four games are on the stove, all in the same jelly family.</p>
+          <div class="simmer" aria-label="The four games">
+            <a href="#wobble-jar">Wobble Jar <small>coming soon</small></a><a href="#wobble-pool">Wobble Pool <small>coming soon</small></a><a href="#wobble-squeeze">Wobble Squeeze <small>coming soon</small></a><a href="#wobble-ripple">Wobble Ripple <small>coming soon</small></a>
           </div>
         </div>
       </div>
@@ -230,7 +372,7 @@
 <footer>
   <div class="wrap">
     <p>© 2026 Jelly Hotpot</p>
-    <p class="links"><a href="/wobble-jar/privacy/">Wobble Jar privacy policy</a><a href="mailto:jellyhotpot.games@gmail.com">Contact</a></p>
+    <p class="links"><a href="/wobble-jar/privacy/">Wobble Jar privacy</a><a href="/wobble-pool/privacy/">Wobble Pool privacy</a><a href="/wobble-squeeze/privacy/">Wobble Squeeze privacy</a><a href="/wobble-ripple/privacy/">Wobble Ripple privacy</a><a href="mailto:jellyhotpot.games@gmail.com">Contact</a></p>
   </div>
 </footer>
 </body>
