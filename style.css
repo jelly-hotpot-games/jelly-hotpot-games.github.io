@@ -66,7 +66,7 @@ nav a:hover { background: #fff; color: var(--hot-d); }
 /* the bundle: four game cards */
 .bundle-band { padding: clamp(30px, 6vw, 64px) 0 clamp(8px, 2vw, 16px); }
 .bundle-title { font-size: clamp(32px, 6.4vw, 52px); margin-top: 8px; }
-.bundle { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; margin-top: clamp(24px, 4vw, 40px); }
+.bundle { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; margin-top: clamp(24px, 4vw, 40px); }
 .game-card { position: relative; display: flex; flex-direction: column; align-items: center; text-align: center; gap: 10px;
   background: var(--card); border: 1px solid var(--line); border-radius: var(--r); padding: 20px 18px 22px; box-shadow: var(--shadow);
   color: var(--ink); text-decoration: none; transition: transform .2s, box-shadow .2s; }
@@ -211,8 +211,29 @@ footer .links { margin-top: 6px; display: flex; justify-content: center; flex-wr
   transform: translateX(-50%) rotate(var(--r)); transition: transform .35s cubic-bezier(.3, 1.4, .5, 1); }
 .fan-phone .phone { padding: clamp(5px, .8vw, 9px); border-radius: clamp(20px, 3vw, 38px); }
 .fan-phone .phone img { border-radius: clamp(15px, 2.3vw, 30px); }
-.fan-phone.p1 { --r: 24deg; z-index: 4; } .fan-phone.p2 { --r: 8deg; z-index: 3; } .fan-phone.p3 { --r: -8deg; z-index: 2; } .fan-phone.p4 { --r: -24deg; z-index: 1; }
-.fan-phone:hover, .fan-phone:focus-visible { transform: translateX(-50%) rotate(var(--r)) translateY(-18px); z-index: 5; }
+.fan-phone.p1 { --r: 30deg; z-index: 6; } .fan-phone.p2 { --r: 18deg; z-index: 5; } .fan-phone.p3 { --r: 6deg; z-index: 4; } .fan-phone.p4 { --r: -6deg; z-index: 3; } .fan-phone.p5 { --r: -18deg; z-index: 2; } .fan-phone.p6 { --r: -30deg; z-index: 1; }
+.fan-phone:hover, .fan-phone:focus-visible { transform: translateX(-50%) rotate(var(--r)) translateY(-18px); z-index: 7; }
 .fan::before { content: ""; position: absolute; left: 10%; right: 10%; bottom: -4%; height: 70%; border-radius: 50%;
   background: radial-gradient(closest-side, rgba(255, 170, 205, .55), rgba(190, 170, 255, .25) 60%, transparent); }
 @media (prefers-reduced-motion: reduce) { .fan-phone { transition: none; } }
+
+/* games 5 and 6, and the one app */
+.game-card.volley .status { background: #ece6ff; color: #4b2fb0; }
+.game-card.blocks .status { background: #fff0dc; color: #8a4b00; }
+.volley-hero .hero-art .glow { background: radial-gradient(closest-side, rgba(170, 140, 255, .5), rgba(255, 160, 200, .25) 60%, transparent); }
+.volley-hero .tag { color: #6a4ff0; }
+.blocks-hero .hero-art .glow { background: radial-gradient(closest-side, rgba(255, 190, 110, .55), rgba(255, 150, 190, .25) 60%, transparent); }
+.blocks-hero .tag { color: #e07a00; }
+.app-hero .hero-art .glow { background: radial-gradient(closest-side, rgba(255, 150, 200, .55), rgba(190, 170, 255, .28) 60%, transparent); }
+.app-hero .tag { color: var(--hot); }
+.app-title { font-size: clamp(34px, 6vw, 54px); margin: 6px 0 4px; color: var(--hot); }
+.ticks { list-style: none; padding: 0; margin: 0 0 20px; display: flex; flex-wrap: wrap; gap: 8px; }
+.ticks li { font-family: Fredoka, system-ui, sans-serif; font-weight: 500; background: #fff; border: 2px solid #ffd0e0; border-radius: 999px; padding: 6px 14px; color: var(--plum); }
+.ticks li::before { content: "\2713  "; color: #2fae5a; font-weight: 700; }
+.phone.wide img { aspect-ratio: 960 / 444; }
+.phone.sm.wide { border-radius: 24px; padding: 6px; }
+.phone.sm.wide img { border-radius: 18px; }
+.shots.wide-shots { grid-auto-columns: minmax(300px, 1fr); }
+@media (min-width: 1000px) { .shots.wide-shots { grid-template-columns: repeat(3, 1fr); } }
+@media (max-width: 760px) { .shots.wide-shots { grid-auto-columns: 84vw; } .ticks { justify-content: center; } .fan-phone { width: clamp(96px, 19vw, 230px); } }
+@media (max-width: 430px) { .nav-app { display: none; } }
